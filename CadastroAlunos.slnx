@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/Itens de Solução/">
+    <File Path="README.md" />
+  </Folder>
+  <Project Path="CadastroAlunos.Application/CadastroAlunos.Application.csproj" />
+  <Project Path="CadastroAlunos.Domain/CadastroAlunos.Domain.csproj" />
+  <Project Path="CadastroAlunos.Infrastructure/CadastroAlunos.Infrastructure.csproj" />
+  <Project Path="CadastroAlunos.UI/CadastroAlunos.UI.csproj" />
+</Solution>
